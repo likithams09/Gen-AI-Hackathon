@@ -1,6 +1,15 @@
 # CareerIQ — AI-Based Career Guidance and Skill Gap Analysis Platform
 
-**An intelligent career guidance platform combining Machine Learning, deterministic analytics, and Generative AI to help job seekers evaluate their resumes, identify skill gaps, and build personalized career roadmaps.**
+<p align="center">
+  <strong>Transforming Resume Insights into Career Direction with AI</strong>
+</p>
+
+<p align="center">
+  <a href="https://career-iq.streamlit.app/">🚀 Live Application</a> |
+  <a href="https://github.com/likithams09/Gen-AI-Hackathon">💻 GitHub Repository</a>
+</p>
+
+---
 
 ## Overview
 
@@ -9,6 +18,8 @@ CareerIQ is a hybrid Machine Learning and Generative AI-powered career guidance 
 The platform analyzes resumes, evaluates ATS compatibility, identifies technical skills, matches candidates with job descriptions, recommends suitable career paths, and generates personalized learning roadmaps.
 
 It combines deterministic Python-based analytics with LLM-powered career intelligence to provide structured, evidence-oriented insights.
+
+**Try CareerIQ:** https://career-iq.streamlit.app/
 
 ## Key Features
 
@@ -35,47 +46,50 @@ It combines deterministic Python-based analytics with LLM-powered career intelli
 ### 4. AI-Powered Career Recommendations
 - Recommend suitable career paths based on resume information.
 - Identify transferable skills.
-- Generate career transition and pivot suggestions.
+- Generate career transition suggestions.
 - Provide AI-assisted career guidance.
 
 ### 5. Skill Verification & Proof-of-Work
 - Generate skill verification quizzes.
-- Audit skills that lack supporting evidence in the resume.
-- Generate suggestions for demonstrating skills through projects.
-- Simulate the potential impact of additional proof of work.
+- Identify skills without sufficient supporting evidence.
+- Audit resume claims using evidence-oriented analysis.
+- Suggest practical projects to demonstrate technical skills.
 
-### 6. Performance & Evaluation
-- Measure processing latency.
+### 6. Performance Evaluation & Monitoring
+- Measure application processing latency.
 - Track session cache hits and misses.
 - Evaluate structured output reliability.
 - Export evaluation results in CSV and JSON formats.
-- Monitor GenAI execution telemetry.
+- Monitor GenAI execution metrics.
+
+---
 
 ## Technology Stack
 
 | Category | Technologies |
 |---|---|
 | Programming Language | Python |
-| Frontend / UI | Streamlit, HTML, CSS |
+| Frontend | Streamlit |
+| Styling | HTML, CSS |
 | Machine Learning | Scikit-learn |
 | Generative AI | Google Gemini API, Groq API |
-| LLM Models | Gemini and Llama |
+| LLM Integration | Gemini, Llama |
 | Data Processing | Pandas |
 | Resume Parsing | pdfplumber, python-docx |
-| Structured Validation | Pydantic |
+| Data Validation | Pydantic |
 | Environment Management | python-dotenv |
 | Version Control | Git, GitHub |
 
 ## System Architecture
 
-CareerIQ follows a modular architecture:
+CareerIQ follows a modular hybrid AI architecture combining deterministic analytics, Machine Learning, and Generative AI.
 
-1. **Resume Input Layer:** Accepts uploaded resumes or pasted resume text.
-2. **Resume Processing Layer:** Extracts, cleans, and preprocesses resume content.
-3. **ML & Analytics Layer:** Performs skill extraction, domain classification, ATS scoring, job matching, and skill-gap analysis.
-4. **Generative AI Layer:** Generates career recommendations, resume feedback, learning roadmaps, and structured insights.
-5. **Evaluation Layer:** Measures system performance, reliability, and execution metrics.
-6. **Presentation Layer:** Displays interactive dashboards and analytical results through Streamlit.
+1. **Input Layer:** Accepts resumes and job descriptions.
+2. **Resume Processing Layer:** Extracts and preprocesses resume information.
+3. **Machine Learning & Analytics Layer:** Performs resume classification, skill extraction, ATS analysis, job matching, and skill-gap analysis.
+4. **Generative AI Layer:** Generates career recommendations, resume feedback, and personalized learning roadmaps.
+5. **Evaluation Layer:** Monitors performance, latency, and structured output reliability.
+6. **Presentation Layer:** Displays interactive results through a Streamlit interface.
 
 ## Project Structure
 
@@ -109,8 +123,8 @@ Gen-AI-Hackathon/
 ### Prerequisites
 - Python 3.10 or later
 - Git
-- Google Gemini API key
-- Groq API key (optional backup provider)
+- Gemini API key
+- Groq API key (if using Groq)
 
 ### Step 1: Clone the repository
 
@@ -130,7 +144,7 @@ cd Gen-AI-Hackathon
 python -m venv venv
 ```
 
-Activate it:
+Activate the environment:
 
 **Windows:**
 ```powershell
@@ -148,18 +162,16 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### Step 5: Configure API keys
+### Step 5: Configure environment variables
 
-Create a `.env` file in the root project directory and add:
+Create a `.env` file in the root directory and configure your API keys:
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key
 GROQ_API_KEY=your_groq_api_key
 ```
 
-The Groq API key is optional when using the Gemini provider.
-
-**Important:** Never upload your `.env` file or expose API keys publicly.
+Never upload your `.env` file or expose API credentials publicly.
 
 ### Step 6: Run the application
 
@@ -167,46 +179,53 @@ The Groq API key is optional when using the Gemini provider.
 streamlit run app.py
 ```
 
-The application will open in your browser, usually at:
+Open the application in your browser:
 
 ```text
 http://localhost:8501
 ```
 
-## Application Modules
+## Module Descriptions
 
 | Module | Responsibility |
 |---|---|
-| `ats_analyzer.py` | Resume ATS scoring and detailed analysis |
-| `career_recommender.py` | Career recommendation logic |
-| `genai_engine.py` | LLM integration and structured AI generation |
+| `ats_analyzer.py` | Resume ATS scoring and evaluation |
+| `career_recommender.py` | Career recommendations |
+| `genai_engine.py` | Generative AI integration |
 | `job_matcher.py` | Resume and job-description matching |
-| `metrics_evaluator.py` | System performance and evaluation |
-| `orphan_skill_auditor.py` | Evidence-based skill auditing |
-| `resume_classifier.py` | Resume domain classification |
-| `resume_parser.py` | Resume text extraction and cleaning |
-| `skill_extractor.py` | Skill extraction and categorization |
-| `skill_gap.py` | Role-based skill-gap analysis |
+| `metrics_evaluator.py` | Performance evaluation |
+| `orphan_skill_auditor.py` | Evidence-oriented skill auditing |
+| `resume_classifier.py` | Resume classification |
+| `resume_parser.py` | Resume text extraction |
+| `skill_extractor.py` | Technical skill extraction |
+| `skill_gap.py` | Skill-gap identification |
 
 ## What Makes CareerIQ Different?
 
-CareerIQ combines deterministic analytical methods with Generative AI rather than relying entirely on LLM-generated responses.
+CareerIQ combines deterministic analytical methods with Generative AI instead of relying entirely on LLM-generated responses.
 
-- Rule-based and ML-assisted resume analytics.
-- Evidence-oriented skill auditing.
-- Structured AI-generated recommendations.
-- Personalized career development roadmaps.
+- Hybrid ML and GenAI architecture.
+- Evidence-oriented skill verification.
+- Structured AI-generated career recommendations.
+- Personalized skill-gap analysis.
+- Practical learning roadmaps.
+- Modular and extensible architecture.
 - Performance monitoring and evaluation.
-- Modular architecture for maintainability.
 
 ## Future Enhancements
 
 - Integration with live job portals and job-market data.
 - Personalized course and certification recommendations.
-- Resume benchmarking against industry-specific requirements.
+- Industry-specific resume benchmarking.
 - Expanded career-domain classification.
-- Cloud deployment and user authentication.
-- Additional evaluation datasets and benchmarking.
+- User authentication and personalized profiles.
+- Enhanced model evaluation and benchmarking.
+
+## Live Demo
+
+**Explore CareerIQ:** https://career-iq.streamlit.app/
+
+**Source Code:** https://github.com/likithams09/Gen-AI-Hackathon
 
 ## Contributors
 
@@ -214,8 +233,10 @@ Developed as part of a Generative AI Hackathon project.
 
 ## License
 
-This project is currently available for educational and demonstration purposes. A formal open-source license has not yet been specified.
+Currently intended for educational and demonstration purposes. No formal open-source license has been specified.
 
 ---
 
-**CareerIQ — Turning Resume Insights into Career Direction.**
+<p align="center">
+  <strong>CareerIQ — Turning Resume Insights into Career Direction.</strong>
+</p>
