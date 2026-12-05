@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://career-iq.streamlit.app/">🚀 Live Application</a> |
-  <a href="https://github.com/likithams09/Gen-AI-Hackathon">💻 GitHub Repository</a>
+  <a href="https://career-iq.streamlit.app/"> Live Application</a> |
+  <a href="https://github.com/likithams09/Gen-AI-Hackathon"> GitHub Repository</a>
 </p>
 
 ---
