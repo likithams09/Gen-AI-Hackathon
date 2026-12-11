@@ -2,7 +2,7 @@
 
 **Transforming Resume Insights into Career Direction with AI**
 
-**Try CareerIQ:**[https://career-iq.streamlit.app/](https://career-iq.streamlit.app/)
+* **Try CareerIQ:**[https://career-iq.streamlit.app/](https://career-iq.streamlit.app/)
 * **Source Code:** [https://github.com/likithams09/Gen-AI-Hackathon](https://github.com/likithams09/Gen-AI-Hackathon)
 
 ---
@@ -13,7 +13,7 @@ CareerIQ is a hybrid Machine Learning and Generative AI-powered career guidance 
 
 The platform analyzes resumes, evaluates ATS compatibility, identifies technical skills, matches candidates with job descriptions, recommends suitable career paths, and generates personalized learning roadmaps. It combines deterministic Python-based analytics with LLM-powered career intelligence to provide structured, evidence-oriented insights.
 
-**Try CareerIQ:** [https://career-iq.streamlit.app/](https://career-iq.streamlit.app/)
+** [https://career-iq.streamlit.app/](https://career-iq.streamlit.app/)
 
 ---
 
