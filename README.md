@@ -116,57 +116,67 @@ Gen-AI-Hackathon/
 ├── .gitignore
 └── requirements.txt
 
-Module Descriptions
-Module	Responsibility
-ats_analyzer.py	Resume ATS scoring and evaluation
-career_recommender.py	Career recommendations
-genai_engine.py	Generative AI integration
-job_matcher.py	Resume and job-description matching
-metrics_evaluator.py	Performance evaluation
-orphan_skill_auditor.py	Evidence-oriented skill auditing
-resume_classifier.py	Resume classification
-resume_parser.py	Resume text extraction
-skill_extractor.py	Technical skill extraction
-skill_gap.py	Skill-gap identification
-What Makes CareerIQ Different?
+```
+## Module Descriptions
+
+| Module | Responsibility |
+| :--- | :--- |
+| `ats_analyzer.py` | Resume ATS scoring and evaluation |
+| `career_recommender.py` | Career recommendations |
+| `genai_engine.py` | Generative AI integration |
+| `job_matcher.py` | Resume and job-description matching |
+| `metrics_evaluator.py` | Performance evaluation |
+| `orphan_skill_auditor.py` | Evidence-oriented skill auditing |
+| `resume_classifier.py` | Resume classification |
+| `resume_parser.py` | Resume text extraction |
+| `skill_extractor.py` | Technical skill extraction |
+| `skill_gap.py` | Skill-gap identification |
+
+---
+
+## What Makes CareerIQ Different?
+
 CareerIQ combines deterministic analytical methods with Generative AI instead of relying entirely on LLM-generated responses:
 
-Hybrid ML and GenAI architecture.
+* Hybrid ML and GenAI architecture.
+* Evidence-oriented skill verification.
+* Structured AI-generated career recommendations.
+* Personalized skill-gap analysis.
+* Practical learning roadmaps.
+* Modular and extensible architecture.
+* Performance monitoring and evaluation.
 
-Evidence-oriented skill verification.
+---
 
-Structured AI-generated career recommendations.
+## Future Enhancements
 
-Personalized skill-gap analysis.
+* Integration with live job portals and job-market data.
+* Personalized course and certification recommendations.
+* Industry-specific resume benchmarking.
+* Expanded career-domain classification.
+* User authentication and personalized profiles.
+* Enhanced model evaluation and benchmarking.
 
-Practical learning roadmaps.
+---
 
-Modular and extensible architecture.
+## Live Demo
 
-Performance monitoring and evaluation.
+* **Explore CareerIQ:** [https://career-iq.streamlit.app/](https://career-iq.streamlit.app/)
+* **Source Code:** [https://github.com/likithams09/Gen-AI-Hackathon](https://github.com/likithams09/Gen-AI-Hackathon)
 
-Future Enhancements
-Integration with live job portals and job-market data.
+---
 
-Personalized course and certification recommendations.
+## Contributors
 
-Industry-specific resume benchmarking.
-
-Expanded career-domain classification.
-
-User authentication and personalized profiles.
-
-Enhanced model evaluation and benchmarking.
-
-Live Demo
-Explore CareerIQ: https://career-iq.streamlit.app/
-
-Source Code: https://github.com/likithams09/Gen-AI-Hackathon
-
-Contributors
 Developed as part of a Generative AI Hackathon project.
 
-License
+---
+
+## License
+
 Currently intended for educational and demonstration purposes. No formal open-source license has been specified.
 
-CareerIQ — Turning Resume Insights into Career Direction.
+---
+
+*CareerIQ — Turning Resume Insights into Career Direction.*
+
