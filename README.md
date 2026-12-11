@@ -2,9 +2,7 @@
 
 **Transforming Resume Insights into Career Direction with AI**
 
-## Live Demo
-
-* **Explore CareerIQ:** [https://career-iq.streamlit.app/](https://career-iq.streamlit.app/)
+**Try CareerIQ:**[https://career-iq.streamlit.app/](https://career-iq.streamlit.app/)
 * **Source Code:** [https://github.com/likithams09/Gen-AI-Hackathon](https://github.com/likithams09/Gen-AI-Hackathon)
 
 ---
