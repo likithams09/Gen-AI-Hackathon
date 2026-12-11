@@ -2,7 +2,10 @@
 
 **Transforming Resume Insights into Career Direction with AI**
 
-[Live Application](https://career-iq.streamlit.app/) | [GitHub Repository](https://github.com/likithams09/Gen-AI-Hackathon)
+## Live Demo
+
+* **Explore CareerIQ:** [https://career-iq.streamlit.app/](https://career-iq.streamlit.app/)
+* **Source Code:** [https://github.com/likithams09/Gen-AI-Hackathon](https://github.com/likithams09/Gen-AI-Hackathon)
 
 ---
 
@@ -156,13 +159,6 @@ CareerIQ combines deterministic analytical methods with Generative AI instead of
 * Expanded career-domain classification.
 * User authentication and personalized profiles.
 * Enhanced model evaluation and benchmarking.
-
----
-
-## Live Demo
-
-* **Explore CareerIQ:** [https://career-iq.streamlit.app/](https://career-iq.streamlit.app/)
-* **Source Code:** [https://github.com/likithams09/Gen-AI-Hackathon](https://github.com/likithams09/Gen-AI-Hackathon)
 
 ---
 
